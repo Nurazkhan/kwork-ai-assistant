@@ -34,7 +34,7 @@ A Chrome extension that auto-generates professional freelance responses for [kwo
 
 1. **Clone this repository:**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/kwork-ai-assistant.git
+   git clone https://github.com/Nurazkhan/kwork-ai-assistant.git
    ```
 
 2. **Open Chrome** and navigate to:
@@ -179,3 +179,4 @@ MIT License — feel free to use, modify, and distribute.
 3. Commit your changes (`git commit -m 'Add amazing feature'`)
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
+
